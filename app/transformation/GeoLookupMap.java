@@ -17,7 +17,7 @@ import play.libs.ws.WSRequestHolder;
 import play.mvc.Http.Status;
 
 /**
- * A map that looks up geo locations for adresses.
+ * A map that looks up geo locations for addresses.
  * 
  * @author Fabian Steeg (fsteeg)
  *
